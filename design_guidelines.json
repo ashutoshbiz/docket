@@ -1,0 +1,228 @@
+{
+  "theme": "light",
+  "archetype": "Archetype 1 (Organic & Earthy) blended with Archetype 4 (Swiss & High-Contrast for SaaS structure)",
+  "design_philosophy": "Professional, approachable, efficient, and trustworthy. Built for busy CA firm partners and Legal firms in India. Emphasizes clarity and relief from manual follow-ups with generous whitespace, high-contrast typography, and a confident Emerald and Teal palette.",
+  "typography": {
+    "font_families": {
+      "heading": "Outfit, sans-serif",
+      "body": "Public Sans, sans-serif",
+      "monospace": "JetBrains Mono, monospace"
+    },
+    "hierarchy": {
+      "h1": "text-5xl sm:text-6xl font-semibold tracking-tight text-slate-900 leading-tight",
+      "h2": "text-3xl sm:text-4xl font-semibold tracking-tight text-slate-900 leading-snug",
+      "h3": "text-xl sm:text-2xl font-medium tracking-tight text-slate-900",
+      "h4": "text-lg font-medium text-slate-900",
+      "body": "text-base text-slate-600 leading-relaxed",
+      "body_small": "text-sm text-slate-500",
+      "label": "text-xs font-bold uppercase tracking-wider text-slate-500"
+    }
+  },
+  "color_palette": {
+    "primary": {
+      "DEFAULT": "#059669",
+      "hover": "#047857",
+      "light": "#D1FAE5"
+    },
+    "secondary": {
+      "DEFAULT": "#0D9488",
+      "hover": "#0F766E",
+      "light": "#CCFBF1"
+    },
+    "background": {
+      "main": "#FFFFFF",
+      "alt": "#F8FAFC",
+      "highlight": "#F0FDF4"
+    },
+    "text": {
+      "primary": "#0F172A",
+      "secondary": "#475569",
+      "muted": "#94A3B8",
+      "inverse": "#FFFFFF"
+    },
+    "border": {
+      "default": "#E2E8F0",
+      "focus": "#059669"
+    }
+  },
+  "spacing_and_layout": {
+    "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+    "section_padding": "py-20 sm:py-24 lg:py-32",
+    "grid_gap": "gap-8 lg:gap-12",
+    "card_padding": "p-6 sm:p-8",
+    "border_radius": {
+      "button": "rounded-full",
+      "card": "rounded-2xl",
+      "input": "rounded-lg"
+    }
+  },
+  "component_rules": {
+    "buttons": {
+      "primary": "bg-emerald-600 hover:bg-emerald-700 text-white font-medium rounded-full px-6 py-3 transition-colors shadow-sm inline-flex items-center justify-center data-testid='btn-primary'",
+      "secondary": "bg-teal-50 hover:bg-teal-100 text-teal-800 font-medium rounded-full px-6 py-3 transition-colors inline-flex items-center justify-center data-testid='btn-secondary'",
+      "outline": "border border-slate-200 hover:border-slate-300 hover:bg-slate-50 text-slate-700 font-medium rounded-full px-6 py-3 transition-colors inline-flex items-center justify-center data-testid='btn-outline'"
+    },
+    "cards": {
+      "default": "bg-white border border-slate-200 rounded-2xl shadow-sm hover:shadow-md transition-shadow",
+      "highlighted": "bg-gradient-to-br from-emerald-50 to-teal-50 border border-emerald-100 rounded-2xl shadow-sm"
+    },
+    "inputs": {
+      "default": "w-full border border-slate-300 rounded-lg px-4 py-2.5 focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 outline-none transition-all text-slate-900 bg-white"
+    },
+    "navigation": {
+      "header": "sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-slate-200",
+      "links": "text-sm font-medium text-slate-600 hover:text-emerald-600 transition-colors"
+    },
+    "badges": {
+      "default": "inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-emerald-100 text-emerald-800"
+    }
+  },
+  "motion": {
+    "transitions": {
+      "default": "transition-all duration-200 ease-in-out"
+    },
+    "animations": {
+      "fade_up": {
+        "initial": { "opacity": 0, "y": 20 },
+        "animate": { "opacity": 1, "y": 0 },
+        "transition": { "duration": 0.5, "ease": "easeOut" }
+      }
+    }
+  },
+  "iconography": {
+    "library": "lucide-react",
+    "style": "Simple line-art, 24px default size, stroke-width 1.5 to 2. Use emerald/teal colors for accents in icons."
+  },
+  "pages": {
+    "Home": {
+      "sections": [
+        {
+          "name": "Hero",
+          "layout": "2-column on desktop (text left, visual right)",
+          "content": "Headline: 'Never chase a client for documents again.' Subheadline: 'Automated WhatsApp reminders, AI classification, and secure vaults. Built for Indian CA & Legal firms.' Primary CTA: 'Get Started'. Secondary CTA: 'How it Works'.",
+          "visual": "A visual flow graphic (built with HTML/CSS) showing: WhatsApp icon -> Document icon -> Secure Vault. Subtly styled with emerald/teal accents."
+        },
+        {
+          "name": "Trust/Security Snippet",
+          "layout": "Horizontal banner below hero",
+          "content": "Logos of fictional CA firms or 'Trusted by 500+ CA partners in India', 'Bank-grade 256-bit encryption'."
+        },
+        {
+          "name": "Before/After (Manual vs Automated)",
+          "layout": "2-column contrast card",
+          "content": "Left (Red/Gray): The old way (Spreadsheets, manual WhatsApp, lost files). Right (Emerald/Teal): The Docket way (Auto-reminders, auto-organized, live dashboard)."
+        },
+        {
+          "name": "How It Works Flow",
+          "layout": "Vertical stepper or horizontal 3-5 step grid",
+          "content": "1. Schedule requests. 2. Auto-reminders via WhatsApp. 3. Client replies with photo. 4. AI classifies document. 5. Stored in secure client vault. (Include escalation logic on step 2)."
+        },
+        {
+          "name": "Features Grid",
+          "layout": "Bento grid or 3-column grid",
+          "content": "Multi-channel collection, AI OCR, Custom schedules, Auto-escalation, Client vaults, Live dashboard."
+        },
+        {
+          "name": "Testimonials",
+          "layout": "Masonry or carousel of cards",
+          "content": "Fictional quotes from CA firm partners emphasizing time saved and deadlines met."
+        },
+        {
+          "name": "CTA Section",
+          "layout": "Centered block with highlighted background",
+          "content": "'Ready to automate your document collection?' CTA button."
+        }
+      ]
+    },
+    "Features": {
+      "sections": [
+        { "name": "Header", "layout": "Centered text", "content": "Deep dive into Docket's capabilities." },
+        { "name": "Feature Details", "layout": "Alternating text/image sections", "content": "Highlighting AI OCR, Escalation Engine, Security, and Dashboard." }
+      ]
+    },
+    "How It Works": {
+      "sections": [
+        { "name": "Header", "layout": "Centered", "content": "5 steps to zero-touch document collection." },
+        { "name": "Step-by-Step", "layout": "Vertical timeline", "content": "Detailed breakdown of the schedule -> reminder -> reply -> AI process -> vault." }
+      ]
+    },
+    "Pricing": {
+      "sections": [
+        { "name": "Header", "layout": "Centered", "content": "Simple pricing for firms of all sizes.", "toggle": "Monthly / Annual" },
+        { "name": "Pricing Cards", "layout": "3 or 4 column grid", "content": "Starter, Growth (Most Popular), Professional, Enterprise." },
+        { "name": "Comparison Table", "layout": "Table", "content": "Detailed feature matrix." }
+      ]
+    },
+    "About": {
+      "sections": [
+        { "name": "Our Story", "layout": "2-column text/image", "content": "Why we built Docket for Indian professionals." },
+        { "name": "Values", "layout": "Grid", "content": "Efficiency, Security, Simplicity." }
+      ]
+    },
+    "FAQ": {
+      "sections": [
+        { "name": "FAQ Accordion", "layout": "Narrow centered column", "content": "Common questions about security, WhatsApp integration, onboarding." }
+      ]
+    },
+    "Contact": {
+      "sections": [
+        { "name": "Contact Options", "layout": "Centered cards", "content": "Simple mailto link for support and sales." }
+      ]
+    },
+    "Auth": {
+      "sections": [
+        { "name": "Login/Signup", "layout": "Centered minimal form card", "content": "Static dummy form, redirects to '#' or dashboard preview." }
+      ]
+    },
+    "Legal": {
+      "sections": [
+        { "name": "Privacy / Terms", "layout": "Narrow prose column", "content": "Standard legal boilerplate text." }
+      ]
+    }
+  },
+  "image_urls": [
+    {
+      "url": "https://images.unsplash.com/photo-1637625854255-d893202554f4?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzF8MHwxfHNlYXJjaHwxfHxtaW5pbWFsJTIwZ2VvbWV0cmljJTIwYmFja2dyb3VuZCUyMHdoaXRlfGVufDB8fHx8MTc4MzE4ODk2OHww&ixlib=rb-4.1.0&q=85",
+      "category": "background",
+      "description": "Abstract white geometric background for Hero or Trust sections."
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1572635148687-307f8ca9b737?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzF8MHwxfHNlYXJjaHwyfHxtaW5pbWFsJTIwZ2VvbWV0cmljJTIwYmFja2dyb3VuZCUyMHdoaXRlfGVufDB8fHx8MTc4MzE4ODk2OHww&ixlib=rb-4.1.0&q=85",
+      "category": "background",
+      "description": "Close up of white wavy lines, subtle texture for feature sections."
+    },
+    {
+      "url": "https://images.pexels.com/photos/7580994/pexels-photo-7580994.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "category": "testimonial",
+      "description": "Confident Indian professional man."
+    },
+    {
+      "url": "https://images.pexels.com/photos/7580837/pexels-photo-7580837.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "category": "testimonial",
+      "description": "Confident Indian professional woman."
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1598411435746-47bfecc3ea98?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAxODF8MHwxfHNlYXJjaHwxfHxpbmRpYW4lMjBwcm9mZXNzaW9uYWwlMjBwb3J0cmFpdHxlbnwwfHx8fDE3ODMxODg5Njh8MA&ixlib=rb-4.1.0&q=85",
+      "category": "testimonial",
+      "description": "Professional man in black dress shirt."
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1612261831360-0171fce17ba9?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzB8MHwxfHNlYXJjaHwxfHxzZWN1cmUlMjB2YXVsdCUyMGFic3RyYWN0fGVufDB8fHx8MTc4MzE4ODk2OXww&ixlib=rb-4.1.0&q=85",
+      "category": "feature",
+      "description": "Secure vault abstract visual for security/vault features."
+    }
+  ],
+  "accessibility_and_testing": {
+    "contrast_standards": "All text must meet minimum 4.5:1 ratio. Button texts must be checked against background.",
+    "testing_attributes": "Add data-testid attributes to all interactive elements (buttons, links, form inputs)."
+  },
+  "instructions_to_main_agent": [
+    "Use standard HTML + Tailwind for marketing layouts. Avoid Shadcn container components if they restrict asymmetrical or fluid designs.",
+    "Use Shadcn primitives for interactive elements (Inputs, Dialogs, Tabs) but style them according to the Tailwind config provided.",
+    "Rely heavily on 'lucide-react' for line-art iconography (WhatsApp, document, vault).",
+    "For the hero WhatsApp->Doc->Vault visual, build it using a CSS grid/flex layout with icons and subtle animated dashes, not a single static image.",
+    "Ensure 'mailto:' is used for contact CTA. (e.g. mailto:hello@docket.com)",
+    "All routes (Home, Features, Pricing, About, FAQ, etc.) should use React Router.",
+    "Use Emerald Green and Teal prominently for accents, buttons, and icons to create a professional yet modern look."
+  ]
+}
